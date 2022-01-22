@@ -1,5 +1,5 @@
-- Entregar un documento .pdf con las capturas y las explicaciones necesarias para resolver  esta actividad. 
-- Incluir en el documento el enlace para acceder a vuestro proyecto. 
-- Añadir en las tareas del Kanban las explicaciones que consideréis necesarias o problemas  que hayan podido surgir. 
-- No eliminar las ramas y adjuntar en el documento una captura del Gitflow que ha resultado  al realizar esta actividad, en GitHub se puede conseguir en el repositorio: 
+- Submit a .pdf document with the captures and explanations necessary to solve this activity.
+- Include in the document the link to access your project.
+- Add in the Kanban tasks the explanations that you consider necessary or problems that may have arisen.
+- Do not delete the branches and attach to the document a screenshot of the Gitflow that has resulted from carrying out this activity, it can be found on GitHub in the repository.
 
